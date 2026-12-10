@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Music Player</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="player-container">
+      <header class="player-header">
+        <h1>Music Player</h1>
+      </header>
+
+      <section class="player-display" aria-live="polite">
+        <div class="album-art">
+          <img
+            id="player-album-art"
+            src="https://cdn.freecodecamp.org/curriculum/js-music-player/quincy-larson-album-art.jpg"
+            alt="Album art for the currently playing song"
+          />
+        </div>
+        <div class="track-info">
+          <p id="player-song-title" class="song-title"></p>
+          <p id="player-song-artist" class="song-artist"></p>
+        </div>
+      </section>
+
+      <section class="player-controls" aria-label="Playback controls">
+        <button id="previous" type="button" aria-label="Previous song">
+          Prev
+        </button>
+        <button id="play" type="button" aria-label="Play">
+          Play
+        </button>
+        <button id="pause" type="button" aria-label="Pause">
+          Pause
+        </button>
+        <button id="next" type="button" aria-label="Next song">
+          Next
+        </button>
+        <button id="shuffle" type="button" aria-label="Shuffle playlist">
+          Shuffle
+        </button>
+      </section>
+
+      <section class="playlist-section" aria-label="Playlist">
+        <h2>Playlist</h2>
+        <ul id="playlist-songs" class="playlist-songs"></ul>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
